@@ -1,0 +1,27 @@
+
+
+
+programa
+{
+	funcao inicio()
+	{
+	real nota1, nota2 , nota3, media
+	 
+	escreva("Digite a primeira nota\n ")
+    leia (nota1 )
+    escreva("Digite sua outra nota\n")
+    leia(nota2)
+    escreva("Digite sua última nota\n ")
+    leia(nota3)
+    media = (nota1 + nota2 + nota3) /3
+    escreva(" O cálculo das suas notas é de ", media , "\n" )
+    se (media) >= (7)
+    escreva(" Você passou!!\n")
+    senao se (media) >= (5.0) 
+   escreva("Você esta de recuperação!!\n")
+    senao
+    escreva("Você reprovou!!")
+
+	}
+
+}
